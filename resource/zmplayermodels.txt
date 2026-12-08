@@ -203,10 +203,10 @@
 
 		"armscolor"				"40 39 31"
 		"armsmodel"				"models/weapons/c_arms_male.mdl"
-		"armsskin"				"9"
+		"armsskin"				"6" // 9
 		"armsbodygroups"
 		{
-			"m_arm_sleeves"		"9"
+			"m_arm_sleeves"		"6" // 9
 		}
 	}
 	"Lawyer"
